@@ -46,6 +46,13 @@ android {
     packagingOptions {
         pickFirst '**/libbanuba-ve-yuv.so'
 
+        resources {
+            excludes += '/META-INF/LICENSE*'
+            excludes += '/META-INF/NOTICE*'
+            excludes += '/META-INF/AL2.0'
+            excludes += '/META-INF/LGPL2.1'
+        }
+
         jniLibs {
             // ! USE INSTEAD OF REMOVED android.bundle.enableUncompressedNativeLibs=false
             useLegacyPackaging = true
@@ -63,7 +70,7 @@ dependencies {
 
     // Banuba Video Editor SDK dependencies
 
-    def banubaSdkVersion = '1.55.0'
+    def banubaSdkVersion = '1.55.1'
     implementation "com.banuba.sdk:ffmpeg:5.3.0"
     implementation "com.banuba.sdk:camera-sdk:${banubaSdkVersion}"
     implementation "com.banuba.sdk:camera-ui-sdk:${banubaSdkVersion}"
@@ -83,6 +90,6 @@ dependencies {
     // Photo Editor SDK dependency
     // WARNING!
     // Remove this dependency if you only use Video Editor SDK
-    def banubaPESdkVersion = '1.4.4'
+    def banubaPESdkVersion = '1.4.5'
     implementation("com.banuba.sdk:pe-sdk:${banubaPESdkVersion}")
 }
