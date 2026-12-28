@@ -88,7 +88,7 @@ Add the Banuba dependencies to your app-level [`build.gradle`](../app/build.grad
 
 ```groovy
 dependencies {
-    def banubaSdkVersion = '1.55.1'
+    def banubaSdkVersion = '1.55.3'
 
     implementation "com.banuba.sdk:ffmpeg:5.3.0"
     implementation "com.banuba.sdk:camera-sdk:${banubaSdkVersion}"
